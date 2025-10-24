@@ -31,4 +31,4 @@ player.CharacterAdded:Connect(function(char)
     end)
 end)
 
-print('Men.. I hate that chair...')
+print('phase 2')
